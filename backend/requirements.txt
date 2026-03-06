@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+asyncpg
+pydantic-settings
+pydantic>=2.0.0
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+chromadb
+apscheduler
+requests
+beautifulsoup4
